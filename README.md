@@ -18,7 +18,7 @@ The scraper engine behind the Aura Terminal ([thisisez.com](https://thisisez.com
 Frontend for the Aura Terminal. The goal is a standardized report format that any scraper or signal source can feed into, building toward a multi-source gestalt trader. Not trying to be Bloomberg. Trying to look in places that the most well-staffed, well-capitalized companies aren't looking. Qualitative market intelligence assembled from the collective unconscious of the internet.
 
 ### [peoples-elbow](https://github.com/degenai/peoples-elbow)
-Source code for [peoples-elbow.com](https://peoples-elbow.com), The People's Elbow: Mutual Aid Massage. Mobile chair massage brought directly to community spaces (card shops, gyms, farmers markets, boutiques), revenue split 50/50 with the host venue. No upselling, no data harvesting, no charity framing. I'm not telling you what to think about the model. I'm just giving you something new to compare things to. First result on Google for "mutual aid massage." Proudly not a charity.
+Source code for [peoples-elbow.com](https://peoples-elbow.com), The People's Elbow: Mutual Aid Massage. Mobile chair massage brought directly to community spaces (card shops, gyms, farmers markets, boutiques), revenue split 50/50 with the host venue. No upselling, no data harvesting, no charity framing. I'm not telling you what to think about the model. I'm just giving you something new to compare things to. First result on Google for "mutual aid massage." Proudly not a charity. The site also carries the [Lead-o-Tron](https://peoples-elbow.com/crm.html), my outreach CRM: it runs in the browser and keeps its data in your own browser or your own Google Drive.
 
 ### GREPstein *(in development)*
 An experiment in letting a single gumshoe find unique patterns, or otherwise organize their thoughts, within a massive document corpus. Built on Cytoscape.js (chosen for scientific robustness over aesthetics: it came out of bioinformatics, not marketing) with a sql.js/WASM database layer and LLM-powered entity extraction. The co-investigator model: the AI doesn't just display a graph, it helps you *think through* what you're looking at. Named because you're literally grep-ing through a corpus for patterns of power.
@@ -45,7 +45,7 @@ Whatever gets it done for the least money:
 - **AI:** DeepSeek API (riding the Chinese price war while it lasts), Ollama for local inference.
 - **Frontend:** HTML/CSS/vanilla JS. React when absolutely necessary.
 - **Hardware:** Dual-Xeon Mac Pro (future local inference), Heltec V3 LoRa nodes (Meshtastic mesh networking).
-- **CRM:** Lead-O-Tron 5000 (Electron/JSON). Feature complete, needs data not features.
+- **CRM:** the Lead-o-Tron, now part of The People's Elbow. Browser only, data in localStorage or your own Google Drive. The first version was a desktop app ([Lead-o-Tron-5000](https://github.com/degenai/Lead-o-Tron-5000), retired).
 - **Rule:** If it costs more than $20/month, I'm doing it wrong.
 
 ---
